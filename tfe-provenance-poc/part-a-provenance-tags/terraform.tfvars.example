@@ -1,0 +1,7 @@
+# Example Terraform variables for Layer A (Proactive Tagging)
+# Copy this to terraform.tfvars and fill in your values
+
+subscription_id = "00000000-0000-0000-0000-000000000000"  # Your Azure subscription ID
+resource_group_name = "rg-provenance-poc"                # Name of resource group for demo resources
+location = "eastus"                                       # Azure region
+git_repo = "your-org/azure_projects"                      # GitHub repo in org/repo format

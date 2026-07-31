@@ -1,0 +1,19 @@
+# Example Terraform variables for Layer B (Real-time Detection)
+# Copy this to terraform.tfvars and fill in your values
+
+hub_subscription_id = "00000000-0000-0000-0000-000000000000"  # Hub subscription for Event Grid/Function
+watched_subscription_ids = [                                    # Subscriptions to monitor for resources
+  "11111111-1111-1111-1111-111111111111",
+  "22222222-2222-2222-2222-222222222222",
+  "33333333-3333-3333-3333-333333333333",
+]
+resource_group_name = "rg-provenance-infrastructure"          # Resource group for Event Grid/Function
+location = "eastus"                                            # Azure region
+tfe_principal_name = "terraform-enterprise"                   # Name substring of TFE service principal
+alert_email = "platform-team@company.com"                     # Email for Activity Log alerts
+alert_webhook_url = "https://hooks.slack.com/services/..."   # (Optional) Slack incoming webhook
+alert_only_on_manual = true                                   # Only alert on manual resources
+function_app_name = "provenance-tagger"                       # Name for Function App
+storage_account_name = "provtaggerstorage12345"              # Globally unique storage account name
+event_grid_topic_name = "provenance-events"                  # Event Grid topic name
+environment = "poc"                                           # Environment name
